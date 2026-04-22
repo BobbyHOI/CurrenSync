@@ -1,0 +1,50 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Xcode / iOS
+build/
+DerivedData/
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+xcuserdata/
+*.xccheckout
+*.moved-aside
+DerivedData
+*.hmap
+*.ipa
+*.xcuserstate
+CurrenSync/Config.swift
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# API / PHP (Laravel)
+CurrenSync-api/.env
+CurrenSync-api/vendor/
+CurrenSync-api/storage/*.key
+CurrenSync-api/storage/framework/cache/data/*
+CurrenSync-api/storage/framework/views/*.php
+CurrenSync-api/storage/framework/sessions/*
+CurrenSync-api/storage/logs/*.log
+CurrenSync-api/bootstrap/cache/*.php
+CurrenSync-api/public/storage
+CurrenSync-api/public/hot
+
+# Node (if used)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Other
+.idea/
+.vscode/
+*.swp
+*.bak

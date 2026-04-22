@@ -1,0 +1,496 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		9C1564F31E42A01F00B70EBB /* Quicksand-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9C1564EF1E42A01F00B70EBB /* Quicksand-Bold.ttf */; };
+		9C1564F41E42A01F00B70EBB /* Quicksand-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9C1564F01E42A01F00B70EBB /* Quicksand-Light.ttf */; };
+		9C1564F51E42A01F00B70EBB /* Quicksand-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9C1564F11E42A01F00B70EBB /* Quicksand-Medium.ttf */; };
+		9C1564F61E42A01F00B70EBB /* Quicksand-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 9C1564F21E42A01F00B70EBB /* Quicksand-Regular.ttf */; };
+		9C244ECC1E311DA6006CFE2C /* LoanHistoryViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C244ECB1E311DA6006CFE2C /* LoanHistoryViewController.swift */; };
+		9C244ECE1E328D17006CFE2C /* DropDownMenuViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C244ECD1E328D17006CFE2C /* DropDownMenuViewController.swift */; };
+		9C2A24DC1E360B1A00DA626B /* UserReloginViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2A24DB1E360B1800DA626B /* UserReloginViewController.swift */; };
+		9C2BE1DA1E3AF67A00B00862 /* UnregisteredCompanyViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C2BE1D91E3AF67A00B00862 /* UnregisteredCompanyViewController.swift */; };
+		9C521D9C1E2EF5FC00F94169 /* HomeViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C521D9B1E2EF5FC00F94169 /* HomeViewController.swift */; };
+		9C521D9E1E302A1700F94169 /* SettingsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C521D9D1E302A1600F94169 /* SettingsViewController.swift */; };
+		9C523EF71E453ADA006BD6C2 /* Intercom.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9C523EF61E453ADA006BD6C2 /* Intercom.framework */; };
+		9C523EF81E453ADB006BD6C2 /* Intercom.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 9C523EF61E453ADA006BD6C2 /* Intercom.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		9C5D833A1E37F464000C901C /* ProfileViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5D83391E37F461000C901C /* ProfileViewController.swift */; };
+		9C5D833C1E37F4D0000C901C /* ProfileImageUpdateViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C5D833B1E37F4D0000C901C /* ProfileImageUpdateViewController.swift */; };
+		9C8D1BFB1E2CD0E6003C8E0C /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8D1BFA1E2CD0E6003C8E0C /* AppDelegate.swift */; };
+		9C8D1BFD1E2CD0E6003C8E0C /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8D1BFC1E2CD0E6003C8E0C /* ViewController.swift */; };
+		9C8D1C001E2CD0E7003C8E0C /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9C8D1BFE1E2CD0E7003C8E0C /* Main.storyboard */; };
+		9C8D1C021E2CD0E7003C8E0C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9C8D1C011E2CD0E7003C8E0C /* Assets.xcassets */; };
+		9C8D1C051E2CD0E7003C8E0C /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9C8D1C031E2CD0E7003C8E0C /* LaunchScreen.storyboard */; };
+		9C8D1C0D1E2CD297003C8E0C /* LoadingScreenViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8D1C0C1E2CD297003C8E0C /* LoadingScreenViewController.swift */; };
+		9C8D1C0F1E2CEB5D003C8E0C /* CreatePinViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8D1C0E1E2CEB5D003C8E0C /* CreatePinViewController.swift */; };
+		9C8D1C111E2CFBA0003C8E0C /* TextFieldMaxLengths.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8D1C101E2CFBA0003C8E0C /* TextFieldMaxLengths.swift */; };
+		9C8D1C131E2CFCBA003C8E0C /* CompanySelectorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8D1C121E2CFCBA003C8E0C /* CompanySelectorViewController.swift */; };
+		9C8D1C151E2D7243003C8E0C /* OneClickLendingViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8D1C141E2D7241003C8E0C /* OneClickLendingViewController.swift */; };
+		9C8D1C171E2E6F0B003C8E0C /* SharedFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C8D1C161E2E6F09003C8E0C /* SharedFunctions.swift */; };
+		9CEAFBFB1E42805D001F82E5 /* ForgotPinViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CEAFBFA1E42805C001F82E5 /* ForgotPinViewController.swift */; };
+		9CF2F3BD1E5258AD00055413 /* Icon-Small-50.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CF2F3B71E5258AC00055413 /* Icon-Small-50.png */; };
+		9CF2F3BE1E5258AD00055413 /* Icon-72.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CF2F3B81E5258AD00055413 /* Icon-72.png */; };
+		9CF2F3BF1E5258AD00055413 /* Icon-Small@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CF2F3B91E5258AD00055413 /* Icon-Small@2x.png */; };
+		9CF2F3C01E5258AD00055413 /* Icon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CF2F3BA1E5258AD00055413 /* Icon@2x.png */; };
+		9CF2F3C11E5258AD00055413 /* Icon-Small.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CF2F3BB1E5258AD00055413 /* Icon-Small.png */; };
+		9CF2F3C21E5258AD00055413 /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 9CF2F3BC1E5258AD00055413 /* Icon.png */; };
+		9CF626DA1E38B0AA002D1C4D /* InformationUpdateViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CF626D91E38B0AA002D1C4D /* InformationUpdateViewController.swift */; };
+		9CF626DC1E38B0E5002D1C4D /* AccountViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CF626DB1E38B0E5002D1C4D /* AccountViewController.swift */; };
+		9CF81C6B1E48CEF700F815EC /* UserDefaults.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CF81C6A1E48CEF600F815EC /* UserDefaults.swift */; };
+		9CFC29C11E349B01006AECCC /* LoanRequestViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CFC29C01E349B00006AECCC /* LoanRequestViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		9C523EF91E453ADD006BD6C2 /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+				9C523EF81E453ADB006BD6C2 /* Intercom.framework in Embed Frameworks */,
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		9C1564EF1E42A01F00B70EBB /* Quicksand-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Quicksand-Bold.ttf"; sourceTree = "<group>"; };
+		9C1564F01E42A01F00B70EBB /* Quicksand-Light.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Quicksand-Light.ttf"; sourceTree = "<group>"; };
+		9C1564F11E42A01F00B70EBB /* Quicksand-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Quicksand-Medium.ttf"; sourceTree = "<group>"; };
+		9C1564F21E42A01F00B70EBB /* Quicksand-Regular.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Quicksand-Regular.ttf"; sourceTree = "<group>"; };
+		9C244ECB1E311DA6006CFE2C /* LoanHistoryViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoanHistoryViewController.swift; sourceTree = "<group>"; };
+		9C244ECD1E328D17006CFE2C /* DropDownMenuViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = DropDownMenuViewController.swift; sourceTree = "<group>"; };
+		9C2A24DB1E360B1800DA626B /* UserReloginViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserReloginViewController.swift; sourceTree = "<group>"; };
+		9C2BE1D91E3AF67A00B00862 /* UnregisteredCompanyViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UnregisteredCompanyViewController.swift; sourceTree = "<group>"; };
+		9C521D9B1E2EF5FC00F94169 /* HomeViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = HomeViewController.swift; sourceTree = "<group>"; };
+		9C521D9D1E302A1600F94169 /* SettingsViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SettingsViewController.swift; sourceTree = "<group>"; };
+		9C523EF61E453ADA006BD6C2 /* Intercom.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; path = Intercom.framework; sourceTree = "<group>"; };
+		9C5D83391E37F461000C901C /* ProfileViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfileViewController.swift; sourceTree = "<group>"; };
+		9C5D833B1E37F4D0000C901C /* ProfileImageUpdateViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProfileImageUpdateViewController.swift; sourceTree = "<group>"; };
+		9C8D1BF71E2CD0E4003C8E0C /* CurrenSync.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CurrenSync.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		9C8D1BFA1E2CD0E6003C8E0C /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		9C8D1BFC1E2CD0E6003C8E0C /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		9C8D1BFF1E2CD0E7003C8E0C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		9C8D1C011E2CD0E7003C8E0C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		9C8D1C041E2CD0E7003C8E0C /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		9C8D1C061E2CD0E7003C8E0C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9C8D1C0C1E2CD297003C8E0C /* LoadingScreenViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoadingScreenViewController.swift; sourceTree = "<group>"; };
+		9C8D1C0E1E2CEB5D003C8E0C /* CreatePinViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CreatePinViewController.swift; sourceTree = "<group>"; };
+		9C8D1C101E2CFBA0003C8E0C /* TextFieldMaxLengths.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = TextFieldMaxLengths.swift; sourceTree = "<group>"; };
+		9C8D1C121E2CFCBA003C8E0C /* CompanySelectorViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CompanySelectorViewController.swift; sourceTree = "<group>"; };
+		9C8D1C141E2D7241003C8E0C /* OneClickLendingViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = OneClickLendingViewController.swift; sourceTree = "<group>"; };
+		9C8D1C161E2E6F09003C8E0C /* SharedFunctions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SharedFunctions.swift; sourceTree = "<group>"; };
+		9CEAFBFA1E42805C001F82E5 /* ForgotPinViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ForgotPinViewController.swift; sourceTree = "<group>"; };
+		9CF2F3B71E5258AC00055413 /* Icon-Small-50.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small-50.png"; sourceTree = "<group>"; };
+		9CF2F3B81E5258AD00055413 /* Icon-72.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-72.png"; sourceTree = "<group>"; };
+		9CF2F3B91E5258AD00055413 /* Icon-Small@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small@2x.png"; sourceTree = "<group>"; };
+		9CF2F3BA1E5258AD00055413 /* Icon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon@2x.png"; sourceTree = "<group>"; };
+		9CF2F3BB1E5258AD00055413 /* Icon-Small.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-Small.png"; sourceTree = "<group>"; };
+		9CF2F3BC1E5258AD00055413 /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		9CF626D91E38B0AA002D1C4D /* InformationUpdateViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = InformationUpdateViewController.swift; sourceTree = "<group>"; };
+		9CF626DB1E38B0E5002D1C4D /* AccountViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AccountViewController.swift; sourceTree = "<group>"; };
+		9CF81C6A1E48CEF600F815EC /* UserDefaults.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = UserDefaults.swift; sourceTree = "<group>"; };
+		9CFC29C01E349B00006AECCC /* LoanRequestViewController.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LoanRequestViewController.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		9C8D1BF41E2CD0E3003C8E0C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C523EF71E453ADA006BD6C2 /* Intercom.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9C1564EE1E429FC700B70EBB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				9CF2F3B61E52586D00055413 /* icons */,
+				9C1564EF1E42A01F00B70EBB /* Quicksand-Bold.ttf */,
+				9C1564F01E42A01F00B70EBB /* Quicksand-Light.ttf */,
+				9C1564F11E42A01F00B70EBB /* Quicksand-Medium.ttf */,
+				9C1564F21E42A01F00B70EBB /* Quicksand-Regular.ttf */,
+			);
+			name = Resources;
+			sourceTree = "<group>";
+		};
+		9C8D1BEE1E2CD0E2003C8E0C = {
+			isa = PBXGroup;
+			children = (
+				9C523EF61E453ADA006BD6C2 /* Intercom.framework */,
+				9C8D1BF91E2CD0E4003C8E0C /* CurrenSync */,
+				9C8D1BF81E2CD0E4003C8E0C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9C8D1BF81E2CD0E4003C8E0C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9C8D1BF71E2CD0E4003C8E0C /* CurrenSync.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9C8D1BF91E2CD0E4003C8E0C /* CurrenSync */ = {
+			isa = PBXGroup;
+			children = (
+				9C1564EE1E429FC700B70EBB /* Resources */,
+				9C8D1BFA1E2CD0E6003C8E0C /* AppDelegate.swift */,
+				9C8D1BFC1E2CD0E6003C8E0C /* ViewController.swift */,
+				9C8D1C0C1E2CD297003C8E0C /* LoadingScreenViewController.swift */,
+				9C8D1BFE1E2CD0E7003C8E0C /* Main.storyboard */,
+				9CF81C6A1E48CEF600F815EC /* UserDefaults.swift */,
+				9CEAFBFA1E42805C001F82E5 /* ForgotPinViewController.swift */,
+				9C8D1C101E2CFBA0003C8E0C /* TextFieldMaxLengths.swift */,
+				9C2BE1D91E3AF67A00B00862 /* UnregisteredCompanyViewController.swift */,
+				9C521D9B1E2EF5FC00F94169 /* HomeViewController.swift */,
+				9C8D1C0E1E2CEB5D003C8E0C /* CreatePinViewController.swift */,
+				9C8D1C161E2E6F09003C8E0C /* SharedFunctions.swift */,
+				9C5D83391E37F461000C901C /* ProfileViewController.swift */,
+				9C5D833B1E37F4D0000C901C /* ProfileImageUpdateViewController.swift */,
+				9CF626D91E38B0AA002D1C4D /* InformationUpdateViewController.swift */,
+				9CF626DB1E38B0E5002D1C4D /* AccountViewController.swift */,
+				9C521D9D1E302A1600F94169 /* SettingsViewController.swift */,
+				9C8D1C121E2CFCBA003C8E0C /* CompanySelectorViewController.swift */,
+				9C8D1C141E2D7241003C8E0C /* OneClickLendingViewController.swift */,
+				9C8D1C011E2CD0E7003C8E0C /* Assets.xcassets */,
+				9C244ECB1E311DA6006CFE2C /* LoanHistoryViewController.swift */,
+				9C244ECD1E328D17006CFE2C /* DropDownMenuViewController.swift */,
+				9CFC29C01E349B00006AECCC /* LoanRequestViewController.swift */,
+				9C2A24DB1E360B1800DA626B /* UserReloginViewController.swift */,
+				9C8D1C031E2CD0E7003C8E0C /* LaunchScreen.storyboard */,
+				9C8D1C061E2CD0E7003C8E0C /* Info.plist */,
+			);
+			path = "CurrenSync";
+			sourceTree = "<group>";
+		};
+		9CF2F3B61E52586D00055413 /* icons */ = {
+			isa = PBXGroup;
+			children = (
+				9CF2F3B71E5258AC00055413 /* Icon-Small-50.png */,
+				9CF2F3B81E5258AD00055413 /* Icon-72.png */,
+				9CF2F3B91E5258AD00055413 /* Icon-Small@2x.png */,
+				9CF2F3BA1E5258AD00055413 /* Icon@2x.png */,
+				9CF2F3BB1E5258AD00055413 /* Icon-Small.png */,
+				9CF2F3BC1E5258AD00055413 /* Icon.png */,
+			);
+			name = icons;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9C8D1BF61E2CD0E3003C8E0C /* CurrenSync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 9C8D1C091E2CD0E8003C8E0C /* Build configuration list for PBXNativeTarget "CurrenSync" */;
+			buildPhases = (
+				9C8D1BF31E2CD0E3003C8E0C /* Sources */,
+				9C8D1BF41E2CD0E3003C8E0C /* Frameworks */,
+				9C8D1BF51E2CD0E3003C8E0C /* Resources */,
+				9C523EF91E453ADD006BD6C2 /* Embed Frameworks */,
+				9C523EFA1E453B04006BD6C2 /* ShellScript */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "CurrenSync";
+			productName = "CurrenSync";
+			productReference = 9C8D1BF71E2CD0E4003C8E0C /* CurrenSync.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		9C8D1BEF1E2CD0E2003C8E0C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 0820;
+				LastUpgradeCheck = 0820;
+				ORGANIZATIONNAME = "Bobby Laleye";
+				TargetAttributes = {
+					9C8D1BF61E2CD0E3003C8E0C = {
+						CreatedOnToolsVersion = 8.2.1;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 9C8D1BF21E2CD0E3003C8E0C /* Build configuration list for PBXProject "CurrenSync" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 9C8D1BEE1E2CD0E2003C8E0C;
+			productRefGroup = 9C8D1BF81E2CD0E4003C8E0C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				9C8D1BF61E2CD0E3003C8E0C /* CurrenSync */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9C8D1BF51E2CD0E3003C8E0C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C8D1C051E2CD0E7003C8E0C /* LaunchScreen.storyboard in Resources */,
+				9C8D1C021E2CD0E7003C8E0C /* Assets.xcassets in Resources */,
+				9CF2F3BE1E5258AD00055413 /* Icon-72.png in Resources */,
+				9CF2F3BF1E5258AD00055413 /* Icon-Small@2x.png in Resources */,
+				9C1564F61E42A01F00B70EBB /* Quicksand-Regular.ttf in Resources */,
+				9CF2F3C01E5258AD00055413 /* Icon@2x.png in Resources */,
+				9C8D1C001E2CD0E7003C8E0C /* Main.storyboard in Resources */,
+				9CF2F3C21E5258AD00055413 /* Icon.png in Resources */,
+				9C1564F31E42A01F00B70EBB /* Quicksand-Bold.ttf in Resources */,
+				9CF2F3C11E5258AD00055413 /* Icon-Small.png in Resources */,
+				9CF2F3BD1E5258AD00055413 /* Icon-Small-50.png in Resources */,
+				9C1564F41E42A01F00B70EBB /* Quicksand-Light.ttf in Resources */,
+				9C1564F51E42A01F00B70EBB /* Quicksand-Medium.ttf in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		9C523EFA1E453B04006BD6C2 /* ShellScript */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "bash \"${BUILT_PRODUCTS_DIR}/${FRAMEWORKS_FOLDER_PATH}/Intercom.framework/strip-frameworks.sh\"";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		9C8D1BF31E2CD0E3003C8E0C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9C8D1C171E2E6F0B003C8E0C /* SharedFunctions.swift in Sources */,
+				9C8D1C151E2D7243003C8E0C /* OneClickLendingViewController.swift in Sources */,
+				9C8D1BFD1E2CD0E6003C8E0C /* ViewController.swift in Sources */,
+				9C521D9E1E302A1700F94169 /* SettingsViewController.swift in Sources */,
+				9C8D1BFB1E2CD0E6003C8E0C /* AppDelegate.swift in Sources */,
+				9CF81C6B1E48CEF700F815EC /* UserDefaults.swift in Sources */,
+				9C8D1C0F1E2CEB5D003C8E0C /* CreatePinViewController.swift in Sources */,
+				9C2BE1DA1E3AF67A00B00862 /* UnregisteredCompanyViewController.swift in Sources */,
+				9C521D9C1E2EF5FC00F94169 /* HomeViewController.swift in Sources */,
+				9C5D833C1E37F4D0000C901C /* ProfileImageUpdateViewController.swift in Sources */,
+				9CF626DC1E38B0E5002D1C4D /* AccountViewController.swift in Sources */,
+				9CF626DA1E38B0AA002D1C4D /* InformationUpdateViewController.swift in Sources */,
+				9C244ECC1E311DA6006CFE2C /* LoanHistoryViewController.swift in Sources */,
+				9CFC29C11E349B01006AECCC /* LoanRequestViewController.swift in Sources */,
+				9C244ECE1E328D17006CFE2C /* DropDownMenuViewController.swift in Sources */,
+				9C2A24DC1E360B1A00DA626B /* UserReloginViewController.swift in Sources */,
+				9CEAFBFB1E42805D001F82E5 /* ForgotPinViewController.swift in Sources */,
+				9C8D1C111E2CFBA0003C8E0C /* TextFieldMaxLengths.swift in Sources */,
+				9C5D833A1E37F464000C901C /* ProfileViewController.swift in Sources */,
+				9C8D1C0D1E2CD297003C8E0C /* LoadingScreenViewController.swift in Sources */,
+				9C8D1C131E2CFCBA003C8E0C /* CompanySelectorViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		9C8D1BFE1E2CD0E7003C8E0C /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				9C8D1BFF1E2CD0E7003C8E0C /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		9C8D1C031E2CD0E7003C8E0C /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				9C8D1C041E2CD0E7003C8E0C /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		9C8D1C071E2CD0E8003C8E0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.2;
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9C8D1C081E2CD0E8003C8E0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9C8D1C0A1E2CD0E8003C8E0C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = (
+					"$(ARCHS_STANDARD)",
+					armv6,
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				INFOPLIST_FILE = "CurrenSync/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "CurrenSync.CurrenSync-CREDIT-NEW-UI";
+				PRODUCT_NAME = CurrenSync;
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		9C8D1C0B1E2CD0E8003C8E0C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = (
+					"$(ARCHS_STANDARD)",
+					armv6,
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(PROJECT_DIR)",
+				);
+				INFOPLIST_FILE = "CurrenSync/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				PRODUCT_BUNDLE_IDENTIFIER = "CurrenSync.CurrenSync-CREDIT-NEW-UI";
+				PRODUCT_NAME = CurrenSync;
+				SWIFT_VERSION = 3.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		9C8D1BF21E2CD0E3003C8E0C /* Build configuration list for PBXProject "CurrenSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C8D1C071E2CD0E8003C8E0C /* Debug */,
+				9C8D1C081E2CD0E8003C8E0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		9C8D1C091E2CD0E8003C8E0C /* Build configuration list for PBXNativeTarget "CurrenSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C8D1C0A1E2CD0E8003C8E0C /* Debug */,
+				9C8D1C0B1E2CD0E8003C8E0C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 9C8D1BEF1E2CD0E2003C8E0C /* Project object */;
+}

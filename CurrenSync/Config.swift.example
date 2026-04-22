@@ -1,0 +1,31 @@
+import Foundation
+
+struct Config {
+    
+    // API Endpoints
+    static let apiBaseUrl = "http://localhost:8000/api"
+    static let authUrl = "http://localhost:8000"
+    
+    // OAuth 2.0 Credentials
+    static let clientId = "[YOUR_CLIENT_ID]"
+    static let clientSecret = "[YOUR_CLIENT_SECRET]"
+    static let oauthScope = "*"
+    
+    // Service Account (Used for initial data fetch)
+    static let serviceUsername = "[SERVICE_ACCOUNT_EMAIL]"
+    static let servicePassword = "[SERVICE_ACCOUNT_PASSWORD]"
+    
+    // External Services
+    static let intercomApiKey = "[YOUR_INTERCOM_API_KEY]"
+    static let intercomAppId = "[YOUR_INTERCOM_APP_ID]"
+    static let tokenPassword = servicePassword // Linked for compatibility
+}
+
+// Global accessor for backward compatibility with existing code
+var endPoint: String {
+    return Config.apiBaseUrl
+}
+
+var endPointToken: String {
+    return Config.authUrl
+}
